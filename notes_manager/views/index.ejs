@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes writing project</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    
+        <div class="main">
+            <div class="form-box">
+                <form action="/create" method="post" >
+                    <input class="title"  type="text" placeholder="Enter the title" name="title">
+                    <textarea class="des" name="description" id="wow" placeholder="Please enter someting to add as description" ></textarea>
+                    <input class="but" type="submit" value="create task">
+
+                </form>
+            </div>
+        </div>
+
+        <div class="tasks">
+
+            
+                    <% if( files.length > 0  ){ %>
+                            <% files.forEach( (file)=>{  %>
+                                <div class="task">
+                                    <div class="head">
+                                        <% file.split(".txt")[0].split("_").map( ( name )=>{ %>
+                                            <%= name %>
+                                            <%  }) %>
+                                    </div>
+                                    <div class="description">
+                                        <a href="/tasks/<%=file%>" > Read more</a>
+                                        <a href="/rename/<%=file%>" > Edit task  </a>
+                                    </div>
+                                </div>
+                            <% }) %>
+                    
+                    <% } else { %>
+                        <h1 class="no-task">No tasks yet....</h1>
+                    <% }  %>
+
+
+                <!-- <div class="task">
+                    <div class="head">
+                        This is a task 
+                    </div>
+                    <div class="description">
+                        This is the description
+                    </div>
+                </div> -->
+        </div>
+
+
+</body>
+</html>

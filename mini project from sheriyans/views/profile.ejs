@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logeds User Profile Page</title>
+    <link rel="stylesheet" href="/css/style.css"> <!-- Linking CSS -->
+</head>
+
+<body>
+
+    <div class="nav">
+        <div class="logo">SDWeb</div>
+        <div class="navv">
+            <a href="/" class="white-color">Home</a>
+            <a href="/login" class="white-color">Login</a>
+            <a href="/" class="white-color">Create User</a>
+            <a href="/profile" class="white-color">Create Post</a>
+            <a class="logout"   href="/logout">logout</a>
+
+
+        </div>
+    </div>
+
+    <div class="main">
+        <h1>Logged in as a <%= user.name %> 👮‍♂️</h1>
+        <div class="acc">
+            <div class="info">
+                <h2>Name : <%= user.name %>
+                </h2>
+                <h2>Email : <%= user.email %>
+                </h2>
+            </div>
+            <div class="pro-img">
+                <h1>👮‍♂️</h1>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="posts">
+        <h1><a href="#" class="post-link">Posts 👮‍♂️: </a> </h1>
+
+        <form class="post-submit" action="/posts/create" method="post">
+            <div class="created-by">Creating post by : <%= user.name %>
+            </div>
+            <input type="text" class="post_input" placeholder="Write the post........." name="postData">
+            <input type="submit" value="Create post" placeholder="Create">
+        </form>
+
+
+
+
+        <% user.posts.reverse().map( ( post )=> { %>
+            <div class="post">
+                <div class="created-by">
+                    <%= user.name %>
+                </div>
+                <div class="post-data">
+                    <%= post.postData %>
+                </div>
+                <div class="liked">
+                    <a href="/like/<%=post._id%>" class="like link-decoration" >
+                        <%=  post.likes.indexOf( user._id ) === -1  ? "Like" : "Unlike"   %>  
+                        🩷:<%= post.likes.length %>
+                    </a>
+                    <a href="/edit/post/<%=post._id%>" class=" edit link-decoration" >Edit</a>
+                </div>
+            </div>
+            <% }) %>
+
+
+
+
+
+
+                <!-- <div class="post">
+            <div class="created-by">User name </div>
+            <div class="post-data"> Hi this is the new post Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Ipsa delectus velit asperiores id suscipit accusamus. At suscipit, nostrum explicabo quod repellendus,
+                odio quis illo corrupti ea odit placeat! Tempore reiciendis velit facere tenetur quidem illo excepturi
+                assumenda, laborum unde? Tempora voluptas doloremque, culpa nemo quis delectus fugit at ipsam error.
+            </div>
+            <div class="liked">Like  🩷: </div>
+        </div> -->
+
+    </div>
+
+
+    <!-- <footer>
+        <div class="noting"></div>
+    </footer> -->
+
+    <script src="script.js"></script> <!-- Linking JS -->
+</body>
+
+</html>

@@ -1,0 +1,156 @@
+*{
+    margin: 0; padding: 0;
+}
+
+body{
+    background-color: black;
+    color: white;
+    
+}
+
+
+a{
+    text-decoration: none;
+}
+.form-box{
+    margin: auto;
+    display: flex;
+    /* background-color: orange; */
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+    align-content: center;
+    /* height: 50vh; */
+    width: 100vw;
+    
+}
+form{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+.title{
+    display: block;
+    padding: 10px 10px;
+    background-color: rgb(41, 41, 41);
+    min-width: 50vw;
+    border-radius: 5px;
+    color: white;
+}
+.des{
+    display: block;
+    padding: 10px ;
+    background-color: rgb(45, 45, 45);
+    resize: none;
+    min-width: 50vw;
+    min-height: 30vh;
+    border-radius: 5px;
+    outline: none;
+    color: white;
+}
+.but{
+    max-width: 100px;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+    background-color: rgb(53, 53, 225);
+    color: white;
+}
+
+.file{
+    /* background-color: orange; */
+}
+
+.tasks{
+    /* background-color: orange; */
+    margin: auto;
+    max-width: 900px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap ;
+}
+
+.no-task{
+    margin: 50px;
+}
+.task{
+    width: 250px;
+    height: 100px;
+    padding: 10px;
+    background-color: rgb(56, 56, 56);
+    border-radius: 10px;
+    margin: 10px;
+}
+.head{
+    font-size: larger;
+}
+.description{
+    font-size: 15px;
+    margin-top: 10px;
+    overflow: hidden;
+    color: rgb(121, 211, 235);
+    display: flex;
+    /* background-color: orange; */
+    align-items: center;
+    justify-content: space-between;
+    min-height: 7vh;
+}
+.description a{
+    color: rgb(121, 211, 235);
+    
+}
+
+.return{
+    text-decoration: none;
+    padding: 10px;
+    font-size: 20px;
+    /* background-color: rgb(39, 39, 39); */
+    margin: 30px;
+    
+}
+.heading{
+    /* border: white 5px solid; */
+    padding: 10px;
+    font-size: larger;
+    background-color: rgb(39, 39, 39);
+    margin: 30px;
+}
+
+.information{
+    padding: 10px;
+    font-size: 20px;
+    background-color: rgb(39, 39, 39);
+    margin: 30px;
+    min-height: 50vh;
+}
+.information-1{
+    padding: 10px;
+    font-size: 20px;
+    background-color: rgb(39, 39, 39);
+    margin: 30px;
+    min-height: 10vh;
+}
+
+
+
+.title-new{
+    width: 70vw;
+    /* background-color: orange; */
+}
+
+.lex-centre{
+    margin: auto    ;
+}
+.rename-but{
+    max-width: 100px;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+    background-color: rgb(33, 231, 224);
+    color: rgb(0, 0, 0);
+    margin: 10px 40px;
+}

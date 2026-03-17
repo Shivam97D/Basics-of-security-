@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editing the post</title>
+    <link rel="stylesheet" href="/css/style.css"> <!-- Linking CSS -->
+</head>
+
+<body>
+
+    <div class="nav">
+        <div class="logo">SDWeb</div>
+        <div class="navv">
+            <a href="/" class="white-color">Home</a>
+            <a href="/login" class="white-color">Login</a>
+            <a href="/" class="white-color">Create User</a>
+            <a href="/profile" class="white-color">Create Post</a>
+            <a class="logout" href="/logout">logout</a>
+
+
+        </div>
+    </div>
+
+    
+    <form class="post-edit" action="/edit/post/<%=post._id%>" method="post">
+        <div class="edited-by">Editing post by : <%= user.name %>
+        </div>
+        <textarea class="post_input" name="updatedData" id=""><%= post.postData %></textarea>
+        <!-- <input type="text" class="post_input" placeholder="Write the post........."  name="newPostData"> -->
+        <input type="submit" value="Update post" placeholder="Update">
+    </form>
+
+    <!-- <footer>
+        <div class="noting"></div>
+    </footer> -->
+
+    <script src="script.js"></script> <!-- Linking JS -->
+</body>
+
+</html>

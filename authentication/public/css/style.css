@@ -1,0 +1,51 @@
+*{
+    margin: 0;padding: 0;
+}
+
+body{
+    background-color: rgb(21, 21, 21);
+    color: white;
+}
+
+.create-account{
+    margin: 20px;
+}
+
+.create-form{
+    margin: 20px;
+    /* border: 5px solid white; */
+}
+.input-box{
+    margin: 10px;
+    padding: 5px 10px;
+    background-color: rgb(45, 45, 45);
+    color: white;
+    /* background-color: transparent; */
+}
+
+.submit-create{
+    margin: 10px;
+    padding: 5px 10px;
+    background-color: rgb(78, 243, 215);    
+}
+
+.submit-create:hover{
+    margin: 10px;
+    padding: 7px 12px;
+    background-color: rgb(17, 123, 105);    
+}
+
+a{
+    text-decoration: none;
+}
+
+.go-login{
+    margin: 50px ; 
+    color: aqua;
+}
+.go-login a{
+    margin: auto ; 
+    color: aqua;
+}
+
+

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes writing project</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+            
+        <form action="/rename" method="post" >
+            <div class="file">
+                <div class="return"><a href="/">Return to main page ☝️</a></div>
+                
+
+                <input aria-disabled=""  type="text"  class="heading title title-new flex-centre" placeholder="the old task name " name="oldtitle" value="Previous name ::<%= `${ file.split('.')[0].split("_").join(" ") }`%>">
+                <input type="text" class="heading title title-new flex-centre" placeholder="Enter the new task name :" name="newtitle">
+                <div class="information-1 ">
+                        <p><%= data %></p>
+                </div>
+                <input class="rename-but" type="submit" value="update task">
+            </div>
+        </form>
+</body>
+</html>
